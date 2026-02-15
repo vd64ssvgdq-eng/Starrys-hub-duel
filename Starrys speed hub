@@ -1,0 +1,18 @@
+--// Starry Hub Duel
+--// Max Speed: 60
+
+local Players = game:GetService("Players")
+local UserInputService = game:GetService("UserInputService")
+
+local player = Players.LocalPlayer
+local character = player.Character or player.CharacterAdded:Wait()
+local humanoid = character:WaitForChild("Humanoid")
+
+local MAX_SPEED = 60
+local DEFAULT_SPEED = 16
+local currentSpeed = DEFAULT_SPEED
+
+-- Function to update speed safely
+local function setSpeed(speed)
+	if speed > MAX_SPEED then
+		speed = M
